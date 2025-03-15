@@ -1,11 +1,15 @@
+# 開発に関すること
 ### デバック方法
-Chromeでのデバック
+#### Chromeでのデバック
 ```
 //基本的にこっち
  flutter run -d chrome
 //fvmを使っている場合 
  fvm flutter run -d chrome 
 ```
+#### Androidのデバック 
+右下にエミュレーターを選択 写真と同じような名前とは限りません
+<img width="728" alt="スクリーンショット 2025-03-15 14 50 05" src="https://github.com/user-attachments/assets/425dce46-4a39-4d68-af7f-2c3af6791f9b" />
 
 ```
 //基本的にこっち
