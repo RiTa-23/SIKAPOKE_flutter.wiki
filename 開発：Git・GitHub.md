@@ -31,7 +31,7 @@ cd {ディレクトリパス}
 github-label-setup --token {Githubのアクセストークン} --labels {自分の設定した.json} myname/myrepo
 ```
 
-### リモート先のブランチをローカルに
+### リモート先のブランチを取得
 例
 ```
 git fetch origin
