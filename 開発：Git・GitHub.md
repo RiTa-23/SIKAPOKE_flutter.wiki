@@ -31,7 +31,12 @@ cd {ディレクトリパス}
 github-label-setup --token {Githubのアクセストークン} --labels {自分の設定した.json} myname/myrepo
 ```
 
-
+### リモート先のブランチをローカルに
+例
+```
+git fetch origin
+git checkout release
+```
 # 参考
 [GitHubでブランチの命名規則を制限する方法](https://qiita.com/taclose/items/dc9eb04b97f2fbcb6fb1)
 [GitHubのLabelをjsonファイルで一括登録する](https://zenn.dev/suzu_prog/articles/5864ad2544b465)
